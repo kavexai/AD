@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom global styles for Kavex audit */
+body {
+  @apply bg-black text-white;
+}
